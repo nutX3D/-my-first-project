@@ -1,4 +1,4 @@
-# 🚀 My First GitHub Project
+#  My First GitHub Project
 
 Hello GitHub! ยินดีต้อนรับสู่โปรเจกต์แรกของ **nutX3D**
 
@@ -21,6 +21,6 @@ Hello GitHub! ยินดีต้อนรับสู่โปรเจกต
 
 ---
 
-## 📫 ช่องทางการติดต่อ
+##  ช่องทางการติดต่อ
 
 - **GitHub:** [@nutX3D](https://github.com)
